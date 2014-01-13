@@ -8,9 +8,60 @@ Online at https://www1.gotomeeting.com/join/955893497
 ### Meeting Notes
 
 #### Jan 13
+##### Rollcall
 
-Attendees: 
-* 
+Jon Salwen (MITRE)
+JD Baker (SparX)
+Bob Natale (MITRE)
+Lew Leinenweber (OGC)
+Vijay Mehra (PM-ISE)
+Justin Stekervetz (NIEM PMO)
+John Wunder (MITRE)
+Allison Lancos (NIEM PMO)
+Paul Lombardi (OMG)
+Peggy Lohman
+Emrah Yasasin
+Akshai Prakash
 
-Action Items: 
-* 
+##### Meeting Logistics and Expectation Setting
+Quick discussion
+
+##### Plan of Action
+	a. CyBox Modeling
+	- start out with CybOx and STIX Core to get the 'basics' right
+	
+	b. STIX Profile Development/Evaluation
+	- Bite-sized chunks to get there
+	- Release versions for STIX (1.0.1)  most suitable
+	- updated versions (RCs) to go out soon
+	- start out with released versions, upgrade as we go, tie this with other efforts implementing STIX
+	- STIX versions are incremental (change logs are available)
+	- Link GitHub projects
+	- STIX would like to create a platform independent model
+		- Concern about duplication in the STIX community
+	
+	c. STIX PSM Generation
+	- OMG STIX PSM could become starting point for STIX model
+	- STIX community will start working on independent model by end of Feb
+	
+	d. NIEM PSM Generation
+	- Mapping template NIEM to STIX
+	- NIEM UML Tool
+		- Open Source: GitHub (using Eclipse)
+		- Commercial: MagicDraw
+		- Commercial: EA from Sparx
+	 
+	e. Timeline
+	- March 2014: submit RFC, if possible 
+	- June 2014: 
+	
+##### Resource Allocation/Sub TF Formation
+- AI: Coordinate in initial STIX / NIEM (Gerald)
+- AI: Import STIX XSD into UML tool (JD)
+- AI: Update on STIX schemas, models, etc. (John) 
+- AI: Open Source NIEM Tools information to group (Justin)
+- AI: Send out GitHub Link for project to group (Gerald)
+
+##### AOB
+
+
