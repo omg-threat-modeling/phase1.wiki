@@ -18,3 +18,5 @@ Online at https://www1.gotomeeting.com/join/955893497
 |05/26|Off - Memorial Day|
 |06/02|RFP final comments and changes (Joint with Risk Team)|
 |06/09|Conceptual Model: Finalization|
+
+Meeting notes are [here](https://github.com/omg-threat-modeling/phase1/wiki/Meeting-Notes). 
