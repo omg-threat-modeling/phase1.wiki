@@ -1,5 +1,3 @@
-### Meeting Notes
-
 #### Meeting minutes for OMG Threat Modeling - Work Session on Mar 31, 2014
 
 Attended: Gerald Beuchelt, John Wunder, Justin Stekervetz, Vijay Mehra, Cory Casanave
