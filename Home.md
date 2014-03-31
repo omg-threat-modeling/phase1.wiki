@@ -14,7 +14,7 @@ Online at https://www1.gotomeeting.com/join/955893497
 |04/28|RFP Creation: Interfaces with Risk Model|
 |05/05|Conceptual Model: Review|
 |05/12|RFP Creation: Initial Draft Review (Joint with Risk Team)|
-|05/19|RFP Creation: Final Draft Review (Joint with Risk Team)|
+|05/19|RFP Creation: Final Review and submission (Joint with Risk Team) - SUBMISSION DEADLINE|
 |05/26|Off - Memorial Day|
-|06/02|RFP Finalization (Joint with Risk Team)|
+|06/02|RFP final comments and changes (Joint with Risk Team)|
 |06/09|Conceptual Model: Finalization|
