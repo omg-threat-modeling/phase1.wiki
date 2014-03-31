@@ -1,5 +1,23 @@
 ### Meeting Notes
 
+#### Meeting minutes for OMG Threat Modeling - Work Session on Mar 31, 2014
+
+Attended: Gerald Beuchelt, John Wunder, Justin Stekervetz, Vijay Mehra, Cory Casanave
+
+1. Rollcall
+
+
+2. Meeting Schedule Planning
+	- Completed on Wiki at https://github.com/omg-threat-modeling/phase1/wiki
+
+3. Outreach Planning
+	- Cory: SIMF community, OASIS (with Djenana) 
+	- Gerald: SFA, Risk Modeling Project, IIC
+	- Vijay, Justin: IJIS, NIEM Emergency team, DoD (MilOps domain)
+	- John: STIX
+
+
+
 #### Jan 13
 ##### Rollcall
 
