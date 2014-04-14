@@ -1,3 +1,38 @@
+
+###Meeting minutes for OMG Threat Modeling - Work Session on Apr 14, 2014
+
+https://www1.gotomeeting.com/join/955893497
+
+Dial +1 (213) 493-0007
+Access Code: 955-893-497
+
+####Attended: Gerald Beuchelt, J.D. Baker, Andy Pendergast, Nick Mansurov, Cory Casanave, Justin Stekervetz, John Wunder
+
+1. Collaboration with Risk Management
+	- RFP to be created in straw man this week and to be shared with risk management
+		- Will share the first draft within group
+	- Risk identification and analysis performed by Risk Management team
+		- Nick to circulate current presentations and draft
+		- Existing interface to threat model included
+		- Some preliminary material available - XMI later
+	- Multiple RFPs are possible/likely
+	- Nick will also run this past UPDM for risk analysis
+		- Existing threat model is aligned with existing UPDM 3 efforts
+		- Gerald to assist in reaching out to UPDM
+	- JD to review requirements
+
+2. Collaboration with SFA
+	- SFA: mapping between ThreatConnect model and CAP performed by OASIS
+	- Andy to get us in touch with Elysa's team to discuss how mapping is done
+		- Cory to drive these discussions from our end
+
+3. Additional Conceptual Model Work
+	- Need some coordination from STIX
+		- John W. to help Cory better understand patterns in STIX
+
+
+
+
 ###Meeting minutes for OMG Threat Modeling - Work Session on Apr 7, 2014
 
 https://www1.gotomeeting.com/join/955893497
@@ -5,7 +40,7 @@ https://www1.gotomeeting.com/join/955893497
 Dial +1 (213) 493-0007
 Access Code: 955-893-497
 
-###Attended: 
+####Attended: 
 Gerald Beuchelt, John Wunder, Justin Stekervetz, Cory Casanave, Vijay Mehra
 
 1. Meeting Planning
