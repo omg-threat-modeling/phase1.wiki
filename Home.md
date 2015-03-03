@@ -1,5 +1,5 @@
 
-## [Please attend our Threat/risk information day!](http://www.omg.org/news/meetings/tc/va-15/special-events/Threat_Risk_Day.htm
+## [Please attend our information day!](http://www.omg.org/news/meetings/tc/va-15/special-events/Threat_Risk_Day.htm)
 
 ### Online Meeting Schedule
 
